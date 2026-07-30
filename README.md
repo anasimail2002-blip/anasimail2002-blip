@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**anasimail2002-blip/anasimail2002-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Anas Ismail Ahmed, a Cybersecurity student building hands-on projects to sharpen my skills.
 
-Here are some ideas to get you started:
+## 🌱 What I'm doing
+- Studying cybersecurity — security fundamentals, systems, and secure development practices
+- Building software projects to understand how systems work (and how they can be broken/secured)
+- Learning by doing, not just tutorials
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Some things I've worked on
+- **Mobile App Development** – a project applying mobile app design concepts
+- **Food Order System** – working through requirements and system design for an ordering platform
+
+## 🎯 Interests
+- Cybersecurity & ethical hacking
+- Secure software development
+- Networking and systems
+
+## 📫 Reach me
+Feel free to explore my repositories below, or connect with me!
+
+---
+⭐ Always open to feedback — let me know what you think of my projects.
